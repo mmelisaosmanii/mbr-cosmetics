@@ -1,0 +1,234 @@
+/* Color Variables (Based on GlowUp images) */
+:root {
+    --primary: rgb(240, 117, 140);       /* Medium Rose/Pink */
+    --primary-dark: rgb(180, 70, 90);    /* Deep Pink/Bordeaux */
+    --background-main: #ffffff;          
+    --background-accent: #fff0f5;        /* Very light pink background for header */
+    --product-placeholder: #fbe6ec;      /* Light pink for product boxes */
+    --text-main: #222222;
+    --text-secondary: #555555;
+    --price-color: var(--primary);       /* Price in the main pink color */
+}
+
+/* --- REUSABLE COMPONENTS (Ensures Navbar/Footer match other files) --- */
+
+/* NAVBAR (Adjusted to match GlowUp styling) */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: var(--background-main);
+    border-bottom: 3px solid var(--background-accent); /* Subtle line */
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: 800;
+    color: var(--primary); /* GlowUp logo color */
+}
+
+.nav-links a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: var(--text-secondary);
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--primary);
+}
+
+.nav-icons {
+    display: flex;
+    align-items: center;
+}
+
+.nav-icons a {
+    text-decoration: none;
+    color: var(--text-main);
+    margin-right: 20px;
+    font-weight: 500;
+}
+
+.cart-btn {
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 5px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.cart-btn:hover {
+    background-color: var(--primary-dark);
+}
+
+
+/* FOOTER (Adjusted to match GlowUp styling) */
+.main-footer {
+    background-color: var(--background-accent); 
+    color: var(--text-secondary);
+    padding: 50px 80px 20px 80px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto 30px auto;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 150px;
+}
+
+.logo-footer {
+    color: var(--primary-dark); 
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.footer-subtitle {
+    font-size: 1.1em;
+    color: var(--text-main);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    line-height: 2;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--primary);
+}
+
+.footer-copyright {
+    text-align: center;
+    border-top: 1px solid #f0f0f0;
+    padding-top: 20px;
+    margin-top: 20px;
+    font-size: 0.9em;
+}
+
+
+/* --- PRODUCTS PAGE SPECIFIC STYLING --- */
+
+/* HEADER / PAGE TITLE */
+.products-header {
+    background-color: var(--background-accent);
+    padding: 80px 40px 60px 40px;
+    text-align: center;
+}
+
+.page-title {
+    font-size: 2.8em;
+    font-weight: 800;
+    margin-bottom: 10px;
+    color: var(--primary-dark);
+}
+
+.page-subtitle {
+    font-size: 1.1em;
+    color: var(--text-secondary);
+}
+
+/* PRODUCTS LIST SECTION */
+.products-list-section {
+    padding: 50px 80px 100px 80px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* HORIZONTAL FILTERS / TABS */
+.filter-tabs {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.filter-btn {
+    background: white;
+    color: var(--text-secondary);
+    border: 1px solid #ddd;
+    padding: 10px 25px;
+    border-radius: 5px;
+    margin: 0 5px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.filter-btn.active {
+    background-color: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+.filter-btn:hover:not(.active) {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+
+/* PRODUCT GRID */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 columns like the image */
+    gap: 30px;
+}
+
+.product-card {
+    background-color: white;
+    border-radius: 8px;
+    text-align: left; /* Text aligned left below the box */
+}
+
+.product-image-placeholder {
+    height: 250px; 
+    width: 100%;
+    /* Use the light pink box style from the image */
+    background-color: var(--product-placeholder);
+    border-radius: 8px;
+    margin-bottom: 15px;
+    transition: box-shadow 0.3s;
+}
+
+.product-card:hover .product-image-placeholder {
+    box-shadow: 0 4px 15px rgba(var(--primary-dark), 0.1);
+}
+
+.product-category {
+    font-size: 0.8em;
+    color: var(--text-secondary);
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.product-name {
+    font-size: 1.1em;
+    font-weight: 600;
+    color: var(--text-main);
+    margin: 0 0 5px 0;
+}
+
+.product-price {
+    font-size: 1.1em;
+    font-weight: 700;
+    /* Use the primary color for the price as seen in the images */
+    color: var(--price-color); 
+}
