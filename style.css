@@ -1,0 +1,176 @@
+/* Base Styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #fdf6f7; 
+}
+
+/* Background Style (light gradient) */
+.background {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+    background: linear-gradient(to bottom, rgba(255, 240, 243, 1), rgba(255, 255, 255, 1));
+}
+
+/* Company Name and Greeting Style */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.company-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5em;
+    /* Main color: rgb(219, 112, 130) */
+    color: rgb(219, 112, 130); 
+    margin: 0;
+}
+
+.greeting {
+    color: #666;
+    margin-top: 5px;
+    font-size: 1em;
+}
+
+/* Login Card Style */
+.login-card {
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 380px; 
+    text-align: center;
+}
+
+.login-card h2 {
+    font-size: 1.5em;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+/* Form Field Styles */
+.field-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.field-group label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 5px;
+    color: #555;
+    font-size: 0.9em;
+}
+
+.input-field {
+    display: flex;
+    align-items: center;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 10px;
+    background-color: #fcfcfc;
+}
+
+.input-field input {
+    border: none;
+    outline: none;
+    flex-grow: 1;
+    padding: 0 5px;
+    font-size: 1em;
+    background-color: transparent;
+}
+
+/* Icon Styles (Font Awesome) */
+.input-field .icon {
+    color: #aaa;
+    margin: 0 5px 0 0; /* Space only on the right of the lock/envelope icon */
+    font-size: 1em;
+}
+
+.input-field .icon-eye {
+    color: #aaa;
+    margin: 0 0 0 5px; /* Space only on the left of the eye icon */
+    font-size: 1em;
+    cursor: pointer;
+}
+
+/* 'Forgot password?' Style */
+.forgot-password {
+    display: block;
+    text-align: right;
+    font-size: 0.9em;
+    /* Main color */
+    color: rgb(219, 112, 130); 
+    text-decoration: none;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+/* 'Log In' Button Style */
+.login-button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    /* Main color */
+    background-color: rgb(219, 112, 130); 
+    color: white;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.login-button:hover {
+    /* Slightly darker shade for hover effect */
+    background-color: rgb(199, 92, 110); 
+}
+
+/* Register Section Style */
+.register-section {
+    margin-top: 20px;
+    font-size: 0.95em;
+    color: #777;
+}
+
+.register-link {
+    /* Main color */
+    color: rgb(219, 112, 130);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.register-link:hover {
+    text-decoration: underline;
+}
+
+/* 'Back to Homepage' Style */
+footer {
+    margin-top: 40px;
+    padding-bottom: 50px;
+}
+
+.back-to-homepage {
+    color: #888;
+    text-decoration: none;
+    font-size: 0.9em;
+}
+
+.back-to-homepage:hover {
+    color: #555;
+}
