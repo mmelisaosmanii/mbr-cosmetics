@@ -1,0 +1,179 @@
+/* Color Variables (Paletë e pastër dhe elegante) */
+:root {
+    --primary: rgb(219, 112, 130);       /* Rozë e ngrohtë */
+    --primary-dark: rgb(100, 40, 50);    /* Ngjyrë e thellë (pothuajse Bordeaux) */
+    --background-main: #ffffff;          
+    --background-subtle: #fafafa;        /* Sfond i lehtë dhe i paanshëm */
+    --text-main: #222222;                /* Tekst i theksuar */
+    --text-secondary: #4a4a4a;           /* Tekst trupi */
+    --border-line: rgba(0, 0, 0, 0.08);  /* Linjë shumë e lehtë */
+}
+
+/* 2. ABOUT HEADER / MISSION SECTION (Historia) */
+.about-head {
+    background-color: var(--background-subtle);
+    padding: 120px 80px 100px 80px;
+    text-align: center;
+}
+
+.about-wrap {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.about-title {
+    font-size: 3.5em; 
+    font-weight: 900;
+    margin-bottom: 20px;
+    color: var(--primary-dark);
+    letter-spacing: -1px;
+    text-transform: uppercase;
+}
+
+.story-box {
+    background-color: var(--background-main);
+    padding: 40px 60px;
+    border-radius: 5px; /* Kënde pak më të mprehta */
+    box-shadow: none; /* Heqim hijet e rënda */
+    border: 1px solid var(--border-line); 
+    text-align: left;
+    font-family: 'Georgia', serif;
+}
+
+.story-text {
+    font-size: 1.15em;
+    line-height: 1.8;
+    color: var(--text-secondary);
+    margin-bottom: 20px;
+}
+
+/* 3. CORE VALUES SECTION (Vlerat Themelore) */
+.values-sec {
+    padding: 100px 80px;
+    background-color: var(--background-main);
+    text-align: center;
+}
+
+.sect-title {
+    font-size: 3em;
+    font-weight: 800;
+    margin-bottom: 80px;
+    color: var(--text-main);
+    position: relative;
+}
+
+/* Linjë dekorative nën titullin e seksionit */
+.sect-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--primary);
+    margin: 15px auto 0 auto;
+}
+
+.values-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.val-card {
+    flex: 1;
+    background-color: var(--background-main);
+    padding: 35px 25px;
+    border-radius: 0; /* Heqim border-radius për pamje minimale */
+    border-bottom: 3px solid #eee; /* Kufi theksues në fund */
+    transition: border-bottom-color 0.3s, background-color 0.3s;
+}
+
+.val-card:hover {
+    background-color: #fffafc; /* Ngjyrë shumë e lehtë në hover */
+    border-bottom-color: var(--primary); /* Linja kryesore merr ngjyrën Rozë */
+}
+
+.val-icon {
+    /* IKONAT: Të thjeshta, por të theksuara */
+    font-size: 2.5em; 
+    color: var(--primary-dark); /* Ngjyra e thellë për kontrast */
+    width: 70px;
+    height: 70px;
+    line-height: 70px;
+    border-radius: 50%;
+    margin: 0 auto 20px auto;
+    display: block;
+    border: 1px solid var(--border-line); 
+    transition: color 0.3s, background-color 0.3s;
+}
+
+.val-card:hover .val-icon {
+    color: white; 
+    background-color: var(--primary); /* Mbushja me Rozë në hover */
+}
+
+.val-title {
+    font-size: 1.5em;
+    font-weight: 700;
+    margin: 0 0 10px 0;
+    color: var(--text-main);
+}
+
+.val-desc {
+    font-size: 1em;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* 4. OUR TEAM SECTION (Ekipi) */
+.team-sec {
+    padding: 100px 80px;
+    background-color: var(--background-subtle);
+    text-align: center;
+}
+
+.team-grid {
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.team-card {
+    text-align: center;
+    padding: 10px;
+}
+
+.member-pic {
+    /* FOTOJA E ANËTARIT: Minimaliste, por e theksuar */
+    font-size: 7em; 
+    width: 180px;
+    height: 180px;
+    line-height: 180px;
+    border-radius: 50%; 
+    background-color: white; 
+    margin: 0 auto 15px auto;
+    border: 3px solid var(--primary-dark); /* Kufi i thellë për tërheqje vëmendjeje */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+.member-pic i {
+    color: var(--primary);
+}
+
+
+.member-name {
+    font-size: 1.8em;
+    font-weight: 800;
+    margin: 15px 0 5px 0;
+    color: var(--text-main);
+}
+
+.member-role {
+    font-size: 1.1em;
+    color: var(--text-secondary);
+    margin: 0;
+    font-weight: 400; /* Role me font më të hollë */
+    font-style: italic;
+}
